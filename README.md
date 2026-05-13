@@ -2,6 +2,9 @@
 
 A clean, minimal tool to generate beautiful color palettes from any hex color. Built with vanilla HTML, CSS, and JavaScript — zero dependencies.
 
+https://color-palette-generator-alpha-murex.vercel.app/
+
+
 ## ✨ Features
 
 - **4 palette types** — Complementary, Analogous, Triadic, and Shades
