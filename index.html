@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chroma — Color Palette Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <main>
+    <header>
+      <h1>CHROMA</h1>
+      <p class="subtitle">Enter a hex color. Get a palette.</p>
+    </header>
+
+    <section class="input-section">
+      <div class="input-row">
+        <div class="color-preview-wrap">
+          <input type="color" id="colorPicker" value="#6C63FF" title="Pick a color" />
+          <div class="color-swatch" id="swatch"></div>
+        </div>
+        <input type="text" id="hexInput" placeholder="#6C63FF" maxlength="7" spellcheck="false" />
+        <button id="generateBtn">Generate</button>
+      </div>
+      <p class="error-msg" id="errorMsg"></p>
+    </section>
+
+    <section class="palette-section" id="paletteSection">
+
+      <div class="palette-group">
+        <h2 class="group-label">Complementary</h2>
+        <div class="palette-row" id="complementary"></div>
+      </div>
+
+      <div class="palette-group">
+        <h2 class="group-label">Analogous</h2>
+        <div class="palette-row" id="analogous"></div>
+      </div>
+
+      <div class="palette-group">
+        <h2 class="group-label">Triadic</h2>
+        <div class="palette-row" id="triadic"></div>
+      </div>
+
+      <div class="palette-group">
+        <h2 class="group-label">Shades</h2>
+        <div class="palette-row" id="shades"></div>
+      </div>
+
+    </section>
+
+    <div class="toast" id="toast">Copied!</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
